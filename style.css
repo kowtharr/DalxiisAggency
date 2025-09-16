@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+.header{
+    max-width: 90vw;
+    height: fit-content;
+    padding: 15px;
+    margin:  10px auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+.logo{
+    display: flex;
+    flex-basis: 30%;
+}
+h2{
+    font-weight: 300;
+}
+nav{
+    flex-basis: 40%;
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font: size 1.3rem; ;
+    padding: 15px;
+    margin-right: 8px;
+}
+nav ul li a:hover{
+    background-color: rgb(240, 240, 240);
+    border-radius: 10px;
+    border: none;
+}
+nav ul li{
+    padding-bottom: 10px;
+}
+/* .Contact-btn{
+    background-color: black;
+    border-radius: 10px;
+    color: white;
+
+} */
+.Contact-btn:hover{
+    color: black;
+    background-color: white;
+
+}
+/* global */
+.logo-text{
+    color: steelblue;
+    font-weight: 500;
+    margin: 3px;
+}
+.high-light  {
+    background-color: orange;
+}
+.title{
+    font-size: 2rem;
+    font-weight: 300;
+    text-align: center;
+    margin-bottom: 15px;
+} 
+.footertiter{
+    font-weight: 500;
+    background-color: #fce6b4;
+    width: 130px;
+}
+ /*goloba ends here  */
+.Active-link{
+    border-bottom: 3px solid #fce6b4;
+}
+a{
+    text-decoration: none;
+}
+/* hero section */
+.hero{
+    display: flex;
+    justify-content: center;
+    height: 400px;
+    background-color: #d5adc8;
+    background-image: linear-gradient(315deg, #d5adc8 0%, #f5bbbd 74%);
+    align-items: center;
+}
+.hero h1{
+    background-color: #f5f9ff;
+    color: black;
+}
+/* showcase Section */
+.containor{
+    width: 90vw;
+    margin: auto;
+}
+.row{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    height: fit-content;
+    margin-top: 30px;
+}
+.col-2{
+    flex-basis: 45%;
+    min-width: 400px;
+    margin: 2%;
+    padding: 50px;
+    background-color: rgb(247,242,233);
+    border-radius: 6px;
+
+}
+.trips{
+    margin-bottom: 80px;
+}
+.col-2 img{
+    width: 100%;
+}
+.trip{
+    min-height: 150px;
+    padding: 15px;
+    box-shadow: 0 1px 3px 0 rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.col-3{
+    flex-basis: 30%;
+    min-width: 400px;
+    background-color: #f5f9f5;
+    padding: 20px;
+    box-shadow: 0 1px 3px 0 rgba(0,0,0,0.2);
+  
+}
+.trip:hover{
+    background-color: #fdf9ef;
+}
+.trip i{
+    font-size: 3rem;
+    margin: 10px;
+}
+.fa-bus{
+    color: steelblue;
+}
+.fa-ship{
+    color: #f5bbbd;
+}
+.fa-plane-departure{
+    color: orange;
+}
+/* footer */
+.footer{
+    height: fit-content;
+    background-color: rgb(230, 230, 230);
+    padding: 40px;
+}
+.col-4{
+    flex-basis: 22%;
+    min-height: 240px;
+    margin: 1%;
+
+}
+.items{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+.items > small{
+    padding: 10px;
+}
+.subfooter{
+    height: 100px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+a{
+    color: inherit;
+}
+i{
+    font-size: 1.4rem;
+    margin-left: 10px;
+    background-color: azure;
+    padding: 5px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px 0 rgba(0,0,0,0.1);
+}
+/* services page */
+.btn{
+    height: 55px;
+    border: none;
+    padding: 15px;
+    font-size: 1.2rem;
+    font-family: inherit;
+    background-color: rgb(107,107,107);
+    color: white;
+    margin: 10px;
+    border:  1px solid black;
+    border-radius: 4px;
+}
+.boxes{
+    background-color: rgb(249,251,253);
+    border-radius: 6px;
+    
+}
+
+.box{
+    border: 1px solid gray;
+    
+}
+.box-one img:hover{
+    transform: translate(120px, 20%);
+    transition: all 3s ease-in-out;
+}
+.box-one{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: #fce6b4;
+}
+.box-two{
+    background-color: #fffcf6;
+}
+/* contact Page */
+.form{
+    background-color: aliceblue;
+    padding: 20px;
+    box-shadow:  0px 0px 5px rgba(0,0,0,0.2);
+}
+.form .formController{
+    width: 100%;
+}
+input{
+    width: 100%;
+    padding: 15x;
+    font-size: 1.2rem;
+    border: none;
+}
+input [type=text]:focus,
+input[type=Email]:focus{
+    outline: none;
+}
+select{
+    padding: 10px;
+    width: 100%;
+    font-size: inherit;
+    border: none;
+}
